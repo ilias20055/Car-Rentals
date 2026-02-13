@@ -1,16 +1,80 @@
-# React + Vite
+🚗 Car Rental System
+<p align="center"> <img src="https://img.shields.io/badge/React-App-61DAFB?style=for-the-badge&logo=react" /> <img src="https://img.shields.io/badge/Redux-Toolkit-764ABC?style=for-the-badge&logo=redux" /> <img src="https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge&logo=vite" /> <img src="https://img.shields.io/badge/Bootstrap-UI-7952B3?style=for-the-badge&logo=bootstrap" /> </p>
+🌍 Live Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 View the Project Online:
+👉 https://ilyascars.netlify.app/
 
-Currently, two official plugins are available:
+Deployed with Netlify
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📌 About The Project
 
-## React Compiler
+Car Rental System is a modern web application that allows users to browse cars and manage a rental cart system.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Built using:
 
-## Expanding the ESLint configuration
+⚛️ React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Redux Toolkit
+
+⚡ Vite
+
+🎨 Bootstrap
+
+✨ Features
+
+✔ Browse available cars
+✔ Add cars to shopping cart
+✔ Increase / decrease quantity
+✔ Automatic total price calculation
+✔ Stock management system
+✔ Disable button when stock is empty
+✔ Clean and responsive UI
+
+🧠 How It Works
+
+Products are stored in Redux state
+
+Cart manages quantity separately
+
+Total price is calculated dynamically
+
+Stock updates automatically when adding/removing items
+
+🗂️ Project Structure
+src/
+ ├── components/
+ ├── store/
+ │    ├── VoitureSlice.js
+ │    ├── CardShopSlice.js
+ ├── images/
+ └── App.jsx
+
+🚀 Installation
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+cd YOUR_REPOSITORY
+npm install
+npm run dev
+
+📈 Future Improvements
+
+Authentication system
+
+Backend integration
+
+Payment gateway
+
+Admin dashboard
+
+Search & filtering system
+
+👨‍💻 Author
+
+Ilyas Ousalh
+Frontend Developer from Morocco 🇲🇦
+
+Passionate about building modern, scalable web applications using React ecosystem.
+
+⭐ Support
+
+If you like this project, don’t forget to give it a ⭐ on GitHub
