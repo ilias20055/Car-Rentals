@@ -6,9 +6,9 @@ const VoitureSlice=createSlice({
     name:'voiture',
     initialState:{
         voitures:[
-            {id:'v1',Marque:'Dacia_logan',TypeCarburant:'Diesel',PrixLocation:'200,000',image:Dacia_Logan,stock:10},
-            {id:'v2',Marque:'Pefot308',TypeCarburant:'Essence',PrixLocation:'250,000',image:Peugeot,stock:8},
-            {id:'v3',Marque:'RangeRover',TypeCarburant:'Diesel',PrixLocation:'550,000',image:Range,stock:5},
+            {id:'v1',Marque:'Dacia_logan',TypeCarburant:'Diesel',PrixLocation:200000,image:Dacia_Logan,stock:10},
+            {id:'v2',Marque:'Pefot308',TypeCarburant:'Essence',PrixLocation:250000,image:Peugeot,stock:8},
+            {id:'v3',Marque:'RangeRover',TypeCarburant:'Diesel',PrixLocation:550000,image:Range,stock:5},
         ]
     },
     reducers:{

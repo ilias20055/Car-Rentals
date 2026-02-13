@@ -33,7 +33,7 @@ export default function ShopingCart() {
                       <span className="fw-bold">{e.quantity}</span>
                       <button className="btn btn-outline-success btn-sm" onClick={() => dispatch(addShop(e))} disabled={e.stock<=0}>+</button>
                     </div>
-                    <h5 className="mb-0">{e.PrixLocation*e.quantity}</h5>
+                    <h5 className="mb-0">{(e.PrixLocation*e.quantity).toLocaleString()}DH</h5>
                     <button className="btn btn-outline-danger btn-sm" onClick={()=>dispatch(deleteAll(e))}>
                       <DeleteOutlineIcon />
                     </button>
